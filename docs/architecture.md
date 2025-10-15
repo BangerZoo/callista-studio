@@ -41,3 +41,10 @@
 4. Connecter Prisma (prisma migrate dev) et brancher le tableau de bord client sur la base.
 5. Integrer la fonctionnalite d'envoi depuis l'application actuelle (SDK interne ou REST simple).
 
+## CMS et personnalisation (Sanity)
+- Studio disponible via `npm run studio` ou sur la route `/studio` du portail.
+- Schemas definis dans `sanity/schemas`, la page d'accueil correspond au document `homePage`.
+- Variables d'environnement a renseigner: `NEXT_PUBLIC_SANITY_PROJECT_ID` et `NEXT_PUBLIC_SANITY_DATASET`.
+- La page d'accueil (`src/app/page.tsx`) lit les contenus Sanity et retombe sur un fallback statique si aucun document publie n'est trouve.
+- Evolutions envisagees: gestion des menus, logos, sections additionnelles et preview temps reel pour les equipes marketing.
+
